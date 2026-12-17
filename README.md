@@ -1,3 +1,19 @@
+# Erdős’s conjecture on sums of two squares in intervals of every positive power length
+
+## Original statement
+
+For every real $\varepsilon>0$, does there exist an integer $N\ge1$ such that for every integer $n\ge N$ the open interval $(n,n+n^\varepsilon)$ contains an element of $S$?
+
+## Source or original work
+
+Paul Erdős, Some Unsolved Problems (1961), Section I, item 28, p. 236. Related to Erdős Problem 222.
+
+## Definitions and assumptions
+
+Let $S=\{m\in\mathbb{Z}_{>0} : \exists x,y\in\mathbb{Z},\ m=x^2+y^2\}$. Either square may be zero.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
