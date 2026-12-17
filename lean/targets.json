@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011114-B59B-SumsOfTwoSquaresOccurInEveryPositivePowerInterval",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "94cee31990061c7c6c35cc2d2d3000df6bea6350ecefaf854bc13c3e1779ab7b",
+      "source": {
+        "revision": "dc96fcf5c631c628181a16948fa7c74c18a1e64f",
+        "path": "README.md",
+        "sha256": "3e8ab2ccf52f83bf2501ef5ae103a2c4fef8ff3c62d1bd8d19362a405d1c94b6",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section I, item 28, printed p. 236, PDF p. 16, first paragraph. Sentence beginning “In fact it seems likely”.",
+        "prior_credit": "Erdős proposes the positive-power interval condition after discussing Bambah and Chowla’s fourth-root bound. Kalmynin’s Conjecture 1 in the 2018 arXiv revision restates the same asymptotic upper-gap question using the distance to the set."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$, does there exist an integer $N\\ge1$ such that for every integer $n\\ge N$ the open interval $(n,n+n^\\varepsilon)$ contains an element of $S$?",
+          "title": "Erdős’s conjecture on sums of two squares in intervals of every positive power length",
+          "value": "The target retains the two strict endpoints and places the threshold inside the quantifier over positive exponents."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$，是否存在整数 $N\\ge1$，使得对每个整数 $n\\ge N$，开区间 $(n,n+n^\\varepsilon)$ 都包含 $S$ 的一个元素？",
+          "title": "Erdős 关于任意正幂长度区间内存在两平方和数的猜想",
+          "value": "冻结目标保留开区间的两个严格端点，并允许起始阈值取决于正指数。"
+        }
+      }
+    }
+  }
 }
